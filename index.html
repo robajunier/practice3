@@ -4,63 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>github tutorial</title>
-    <link rel="stylesheet" href="./assets/css/main_style.css">
+    <link rel="stylesheet" href="./style.css">
     <style>
         body{
-            background-color: rgb(103, 23, 179);
-            color: aliceblue;
-        }
-        .container{
-            align-items: center;
-            text-align: center;
-            border: 1px solid white;
-            margin-left: 100px;
-            margin-right: 100px;
-            background-color: rgb(40, 128, 128);
-
-        }
-        #myh1{
-            color: black;
-        }
-        #btn{
-            font-size: 20px;
-            padding: 8px 14px;
-            margin-bottom: 5px;
-            border: none;
-            cursor: pointer;
-            border-radius: 10px;
+            background-color: rgb(9, 69, 69);
+            color: azure;
         }
     </style>
 </head>
 <script src="./assets/js/main_script.js"></script>
 <body>
-    <h1 style="text-align: center;">welcome to our company</h1>
-    <div class="container">
-        <h1 id="myh1">login page</h1>
+    <h1>welcome to my website</h1>
+    <p>this is paragraph</p>
 
-    <form action="" id="form">
-        <label for="">First name:</label>
-        <input type="text" id="text1"><br><br>
-        <label for="">Last name:</label>
-        <input type="text" id="text2"><br>
-        <label for="">your email:</label>
-        <input type="text"><br>      <br>
-        <button id="btn">submit</button>
-    </form>
- 
- </div>
-   <script>
-    const input = document.getElementById("text1")
-    const input2 = document.getElementById("text2")
-    const button = document.getElementById("btn")
-
-    button.addEventListener("click", (event) =>{
-        if ( input.value.trim() === "" || input2.value.trim() === ""){
-         window.alert("please fill in all fields")
-        }else{
-            window.alert("Login succsesfully")
-        }
-    })
-   </script>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+        Sint eum officiis veritatis, consequatur velit. Rerum, facere
+        . Praesentium natus tempore odit dignissimos!
+    </p>
+    
 </body>
 </html>
